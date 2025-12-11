@@ -1,0 +1,9 @@
+Nama File,Operator,Objek,Jenis Noise,Nilai Rata-rata Intensitas (Mean Magnitude)
+Seg_FreiChen_Ref_Land_gray_landscape.jpg,FreiChen,Land,None (Referensi),22.15
+Seg_FreiChen_Ref_Port_gray_portrait.jpg,FreiChen,Port,None (Referensi),9.28
+Seg_Prewitt_Ref_Land_gray_landscape.jpg,Prewitt,Land,None (Referensi),19.65
+Seg_Prewitt_Ref_Port_gray_portrait.jpg,Prewitt,Port,None (Referensi),8.26
+Seg_Roberts_Ref_Land_gray_landscape.jpg,Roberts,Land,None (Referensi),5.66
+Seg_Roberts_Ref_Port_gray_portrait.jpg,Roberts,Port,None (Referensi),2.06
+Seg_Sobel_Ref_Land_gray_landscape.jpg,Sobel,Land,None (Referensi),25.91
+Seg_Sobel_Ref_Port_gray_portrait.jpg,Sobel,Port,None (Referensi),11.19
