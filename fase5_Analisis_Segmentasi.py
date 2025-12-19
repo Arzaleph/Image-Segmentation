@@ -9,7 +9,7 @@ output_csv = "Laporan_Segmentasi.csv"
 def calculate_mean_magnitude(img):
     if img is None:
         return 0.0
-    
+        32
     return np.mean(img)
 
 def run_segmentation_eval():
