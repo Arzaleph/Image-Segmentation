@@ -1,9 +1,49 @@
 Nama File,Operator,Objek,Jenis Noise,Nilai Rata-rata Intensitas (Mean Magnitude)
-Seg_FreiChen_Ref_Land_gray_landscape.jpg,FreiChen,Land,None (Referensi),22.15
-Seg_FreiChen_Ref_Port_gray_portrait.jpg,FreiChen,Port,None (Referensi),9.28
-Seg_Prewitt_Ref_Land_gray_landscape.jpg,Prewitt,Land,None (Referensi),19.65
-Seg_Prewitt_Ref_Port_gray_portrait.jpg,Prewitt,Port,None (Referensi),8.26
-Seg_Roberts_Ref_Land_gray_landscape.jpg,Roberts,Land,None (Referensi),5.66
-Seg_Roberts_Ref_Port_gray_portrait.jpg,Roberts,Port,None (Referensi),2.06
-Seg_Sobel_Ref_Land_gray_landscape.jpg,Sobel,Land,None (Referensi),25.91
-Seg_Sobel_Ref_Port_gray_portrait.jpg,Sobel,Port,None (Referensi),11.19
+Seg_FreiChen_Filt_Mean_Land.jpg,FreiChen,Mean,Unknown,34.02
+Seg_FreiChen_Filt_Mean_Port.jpg,FreiChen,Mean,Unknown,19.37
+Seg_FreiChen_Filt_Med_Land.jpg,FreiChen,Med,Unknown,28.88
+Seg_FreiChen_Filt_Med_Port.jpg,FreiChen,Med,Unknown,11.88
+Seg_FreiChen_Noisy_Gauss_Land.jpg,FreiChen,Gauss,Unknown,56.89
+Seg_FreiChen_Noisy_Gauss_Port.jpg,FreiChen,Gauss,Unknown,39.83
+Seg_FreiChen_Noisy_SP_Land.jpg,FreiChen,SP,Unknown,56.36
+Seg_FreiChen_Noisy_SP_Port.jpg,FreiChen,SP,Unknown,38.15
+Seg_FreiChen_Ori_Color_Land.jpg,FreiChen,Color,Unknown,22.13
+Seg_FreiChen_Ori_Color_Port.jpg,FreiChen,Color,Unknown,9.26
+Seg_FreiChen_Ori_Gray_Land.jpg,FreiChen,Gray,Unknown,22.15
+Seg_FreiChen_Ori_Gray_Port.jpg,FreiChen,Gray,Unknown,9.28
+Seg_Prewitt_Filt_Mean_Land.jpg,Prewitt,Mean,Unknown,29.79
+Seg_Prewitt_Filt_Mean_Port.jpg,Prewitt,Mean,Unknown,16.92
+Seg_Prewitt_Filt_Med_Land.jpg,Prewitt,Med,Unknown,25.63
+Seg_Prewitt_Filt_Med_Port.jpg,Prewitt,Med,Unknown,10.52
+Seg_Prewitt_Noisy_Gauss_Land.jpg,Prewitt,Gauss,Unknown,50.06
+Seg_Prewitt_Noisy_Gauss_Port.jpg,Prewitt,Gauss,Unknown,34.60
+Seg_Prewitt_Noisy_SP_Land.jpg,Prewitt,SP,Unknown,50.06
+Seg_Prewitt_Noisy_SP_Port.jpg,Prewitt,SP,Unknown,33.46
+Seg_Prewitt_Ori_Color_Land.jpg,Prewitt,Color,Unknown,19.63
+Seg_Prewitt_Ori_Color_Port.jpg,Prewitt,Color,Unknown,8.24
+Seg_Prewitt_Ori_Gray_Land.jpg,Prewitt,Gray,Unknown,19.65
+Seg_Prewitt_Ori_Gray_Port.jpg,Prewitt,Gray,Unknown,8.26
+Seg_Roberts_Filt_Mean_Land.jpg,Roberts,Mean,Unknown,8.49
+Seg_Roberts_Filt_Mean_Port.jpg,Roberts,Mean,Unknown,5.29
+Seg_Roberts_Filt_Med_Land.jpg,Roberts,Med,Unknown,6.84
+Seg_Roberts_Filt_Med_Port.jpg,Roberts,Med,Unknown,2.67
+Seg_Roberts_Noisy_Gauss_Land.jpg,Roberts,Gauss,Unknown,22.64
+Seg_Roberts_Noisy_Gauss_Port.jpg,Roberts,Gauss,Unknown,18.40
+Seg_Roberts_Noisy_SP_Land.jpg,Roberts,SP,Unknown,19.78
+Seg_Roberts_Noisy_SP_Port.jpg,Roberts,SP,Unknown,13.99
+Seg_Roberts_Ori_Color_Land.jpg,Roberts,Color,Unknown,5.65
+Seg_Roberts_Ori_Color_Port.jpg,Roberts,Color,Unknown,2.05
+Seg_Roberts_Ori_Gray_Land.jpg,Roberts,Gray,Unknown,5.66
+Seg_Roberts_Ori_Gray_Port.jpg,Roberts,Gray,Unknown,2.06
+Seg_Sobel_Filt_Mean_Land.jpg,Sobel,Mean,Unknown,40.18
+Seg_Sobel_Filt_Mean_Port.jpg,Sobel,Mean,Unknown,23.17
+Seg_Sobel_Filt_Med_Land.jpg,Sobel,Med,Unknown,33.62
+Seg_Sobel_Filt_Med_Port.jpg,Sobel,Med,Unknown,14.23
+Seg_Sobel_Noisy_Gauss_Land.jpg,Sobel,Gauss,Unknown,67.37
+Seg_Sobel_Noisy_Gauss_Port.jpg,Sobel,Gauss,Unknown,48.64
+Seg_Sobel_Noisy_SP_Land.jpg,Sobel,SP,Unknown,63.25
+Seg_Sobel_Noisy_SP_Port.jpg,Sobel,SP,Unknown,43.33
+Seg_Sobel_Ori_Color_Land.jpg,Sobel,Color,Unknown,25.89
+Seg_Sobel_Ori_Color_Port.jpg,Sobel,Color,Unknown,11.16
+Seg_Sobel_Ori_Gray_Land.jpg,Sobel,Gray,Unknown,25.91
+Seg_Sobel_Ori_Gray_Port.jpg,Sobel,Gray,Unknown,11.19

@@ -3,7 +3,7 @@ import numpy as np
 import os
 import csv
 
-folder_input = "4_Segmented"
+folder_input = "4_Segmentasi"
 output_csv = "Laporan_Segmentasi.csv"
 
 def calculate_mean_magnitude(img):
